@@ -1,0 +1,17 @@
+method,variable,masked_cells,MAE
+mean,hours,53,4.3578954
+mean,sleep,56,0.5201284
+mean,balance,33,9.6414142
+mean,support_used,55,0.47865042
+median,hours,53,4.3551409
+median,sleep,56,0.51870272
+median,balance,33,9.7414497
+median,support_used,55,0.34545455
+kNN,hours,53,4.1837483
+kNN,sleep,56,0.63606544
+kNN,balance,33,11.194075
+kNN,support_used,55,0.46909091
+regression,hours,53,3.8514541
+regression,sleep,56,0.50069515
+regression,balance,33,7.8751757
+regression,support_used,55,0.4774659

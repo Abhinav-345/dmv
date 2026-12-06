@@ -1,0 +1,35 @@
+Raw rows 725, exact duplicates removed 5
+Canonical rows 720, unmatched keys 0
+Zone conflicts resolved from register 12
+hours | raw missing 29, invalid 6
+sleep | raw missing 29, invalid 0
+balance | raw missing 29, invalid 0
+staff = 720
+units = 36
+unit_size = 20
+night_minus_day = 10.19503938333333
+ci = [7.416596409374996, 12.989263982395823]
+anova_f = 22.920284331644773
+anova_p = 5.742607901579602e-07
+corr = 0.8028670701256385
+corr_p = 3.839065420149432e-09
+top_coping = Peer contact
+top_coping_n = 304
+model.train = 540
+model.test = 180
+model.train_groups = 27
+model.test_groups = 9
+model.mae = 6.347512811889936
+model.baseline = 9.047320488888888
+model.r2 = 0.4820445752864997
+model.variance = [0.5272737923685223, 0.23090640218651232]
+model.thresholds = [41.57881164550781, 46.85586929321289, 53.035573959350586]
+model.sample = 135
+model.zflag = 2
+model.iqrflag = 4
+model.duplicate_r = 0.9999999999999941
+model.chi = 1.4704298158843625
+model.chi_p = 0.8318662269824602
+model.chi_df = 4
+model.feature = hours
+model.target = stress

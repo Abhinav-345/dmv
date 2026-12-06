@@ -1,0 +1,362 @@
+[
+  {
+    "unit": {
+      "key": "U01",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U02",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U03",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U04",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U05",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U06",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U07",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U08",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U09",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U10",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U11",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U12",
+      "zone": "Central"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U13",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U14",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U15",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U16",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U17",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U18",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U19",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U20",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U21",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U22",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U23",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U24",
+      "zone": "East"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U25",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U26",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U27",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U28",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Day"
+    }
+  },
+  {
+    "unit": {
+      "key": "U29",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U30",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U31",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U32",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Rotating"
+    }
+  },
+  {
+    "unit": {
+      "key": "U33",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U34",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Extended",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U35",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Limited",
+      "rota": "Night"
+    }
+  },
+  {
+    "unit": {
+      "key": "U36",
+      "zone": "West"
+    },
+    "welfare": {
+      "access": "Standard",
+      "rota": "Night"
+    }
+  }
+]
